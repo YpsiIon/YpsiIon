@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm YpsiIon 👋
+# Hi, I'm Ypsilon 👋
 
 **I build self-hosted tools and AI agents that keep personal data where it belongs: with its owner.**
 
